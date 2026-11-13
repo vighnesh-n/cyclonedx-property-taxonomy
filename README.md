@@ -358,7 +358,7 @@ CycloneDX SBOM:
 
 This taxonomy is maintained by CyberNX Technologies Pvt. Ltd.  
 For questions, corrections, or additions, open an issue at:  
-**https://github.com/orgs/cybernxtech/cyclonedx-property-taxonomy/issues**
+**[https://github.com/cybernxtech/cyclonedx-property-taxonomy/issues](https://github.com/cybernxtech/cyclonedx-property-taxonomy/issues)**
 
 | Version | Date | Changes |
 |---------|------|---------|
